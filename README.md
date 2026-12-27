@@ -68,14 +68,17 @@ Alert when all of these hold: DMARC passes; the From domain is privacy-proxied a
 The landing page was not resolved, so the specific harvesting mechanism (credential page or payment page) is unconfirmed. WHOIS was checked for the sending domain; IP reputation and the landing page were not resolved. No attempt was made to determine whether the ActiveCampaign account was rented or compromised.
 
 ## 11. Evidence appendix
-
 | Ref | Evidence | File |
 | --- | --- | --- |
-| E1 | Gmail "Show original" screenshot: Message-ID, SPF, DKIM, DMARC verdicts | evidence/E1-headers.png |
-| E2 | Raw header text exported from the same view | evidence/E2-headers.txt |
-| E3 | Message body screenshot, anchor text visible | evidence/E3-body.png |
-| E4 | Link destination captured by long press, never opened | evidence/E4-link.txt |
-| E5 | WHOIS for nogigiddy[.]com: created 2022-04-09, GoDaddy, Domains By Proxy | evidence/E5-whois.txt |
+| E1 | Gmail "Show original" screenshot: Message-ID, SPF, DKIM, DMARC verdicts | [evidence/E1-headers.png](evidence/E1-headers.png) |
+| E2 | Raw header text exported from the same view | [evidence/E2-headers.txt](evidence/E2-headers.txt) |
+| E3 | Message body screenshot, anchor text visible | [evidence/E3-body.png](evidence/E3-body.png) |
+| E4 | Link destination captured by long press, never opened | [evidence/E4-link.txt](evidence/E4-link.txt) |
+| E5 | WHOIS for nogigiddy[.]com: created 2022-04-09, GoDaddy, Domains By Proxy | [evidence/E5-whois.txt](evidence/E5-whois.txt) |
+
+### Visual Proof
+![E1 Headers](evidence/E1-headers.png)
+![E3 Body](evidence/E3-body.png)
 
 Evidence handling: sample received 30 November 2026 and exported 27 December 2026 from the analyst's own mailbox. Raw copy saved as original.eml, SHA-256 bc5280028bafbb7cd7adf48b8fdab1b439697582bfd3716fc8cb407b7fec674f, computed 27 December 2026. Header export and screenshots retained unmodified. The link target is stored defanged and was never opened, so no redirect was followed.
 
