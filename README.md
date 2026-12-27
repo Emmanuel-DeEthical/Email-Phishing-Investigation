@@ -10,7 +10,7 @@ An email arrived in a personal Gmail inbox claiming the recipient had been award
 
 ## 2. Sample details
 
-From: "Skylar henderson" <help@nogigiddy.com>, sent using ActiveCampaign Mailer
+From: "Skylar henderson" <help@nogigiddy[.]com>, sent using ActiveCampaign Mailer
 To: [redacted]
 Subject: Your Response Has Been Received
 Received: 30 November 2026, 18:38 Africa/Lagos
@@ -18,7 +18,7 @@ Body: false premise of a submitted response, a fixed award figure of $7,395, a 6
 
 ## 3. Header and infrastructure analysis
 
-Message-ID: <833500269.21532325.1796057176293@service-v2-7c584ccd5b-m2vxq>. The host part is an ActiveCampaign sending service, and the 10-digit number resolves as a Unix timestamp to 16:46 UTC on 30 November 2026, matching the platform's Created field. Created 17:46 local, delivered after 3135 seconds (52 minutes), Gmail receipt stamped 09:38:31 -0800, which is 17:38 UTC. All three clocks agree once timezone is normalised, indicating a queue-based bulk sender rather than an interactive mail client.
+Message-ID: <833500269[.]21532325[.]1796057176293@service-v2-7c584ccd5b-m2vxq>. The host part is an ActiveCampaign sending service, and the 10-digit number resolves as a Unix timestamp to 16:46 UTC on 30 November 2026, matching the platform's Created field. Created 17:46 local, delivered after 3135 seconds (52 minutes), Gmail receipt stamped 09:38:31 -0800, which is 17:38 UTC. All three clocks agree once timezone is normalised, indicating a queue-based bulk sender rather than an interactive mail client.
 
 SPF: PASS, IP 192.92.97.243 (authorised by nogigiddy.com)
 DKIM: PASS, d=nogigiddy.com
@@ -29,9 +29,9 @@ Interpretation: all three checks confirm the message genuinely originated from n
 ## 4. Link analysis
 
 Anchor text: "Click Here & Complete Now"
-Target: https://tasteoftheoldcountry.acemlnd.com/lt.php?x=4Ddyo.rEJFmf5pF.yNHKwSQUxKAljdLvjecxZHHDI3LP5p3AzQDHVRJx1n2lvdX3wuY4zKV8JnCb6XV50U2Ih1Ru1HMn-RVfjTZo45fIJXbs5HV60NyYUOS-1X-giN~2
+Target: hxxps://tasteoftheoldcountry[.]acemlnd[.]com/lt[.]php?x=4Ddyo[.]rEJFmf5pF[.]yNHKwSQUxKAljdLvjecxZHHDI3LP5p3AzQDHVRJx1n2lvdX3wuY4zKV8JnCb6XV50U2Ih1Ru1HMn-RVfjTZo45fIJXbs5HV60NyYUOS-1X-giN~2
 
-acemlnd.com is a link-tracking domain controlled by ActiveCampaign, and the /lt.php?x= handler is its click tracker. The subdomain tasteoftheoldcountry is the account slug, the identifier for the marketing account the mail came from, which is unrelated to the claimed sender. The final landing page sits behind the redirect and was not resolved. The address was obtained by copying the link, never by clicking it.
+acemlnd[.]com is a link-tracking domain controlled by ActiveCampaign, and the /lt.php?x= handler is its click tracker. The subdomain tasteoftheoldcountry is the account slug, the identifier for the marketing account the mail came from, which is unrelated to the claimed sender. The final landing page sits behind the redirect and was not resolved. The address was obtained by copying the link, never by clicking it.
 
 ## 5. Social engineering analysis
 
