@@ -1,0 +1,85 @@
+ ┌──(emmanuel㉿kali)-[~]
+└─$ whois 192.92.97.243
+
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+NetRange:       192.92.97.0 - 192.92.97.255
+CIDR:           192.92.97.0/24
+NetName:        AC-ACTS
+NetHandle:      NET-192-92-97-0-1
+Parent:         NET192 (NET-192-0-0-0-0)
+NetType:        Direct Allocation
+OriginAS:       
+Organization:   ActiveCampaign, Inc. (ACTIV-68)
+RegDate:        2015-01-29
+Updated:        2021-12-14
+Comment:        -----BEGIN CERTIFICATE-----MIIDnjCCAoYCCQCgloRsWxxc7zANBgkqhkiG9w0BAQsFADCBkDELMAkGA1UEBhMCVVMxCzAJBgNVBAgMAklMMRAwDgYDVQQHDAdDaGljYWdvMRcwFQYDVQQKDA5BY3RpdmVDYW1wYWlnbjEbMBkGA1UEAwwSYWN0aXZlY2FtcGFpZ24uY29tMSwwKgYJKoZIhvcNAQkBFh1wb3N0bWFzdGVyQGFjdGl2ZWNhbXBhaWduLmNvbTAeFw0xODEwMzExNTQzNDVaFw0xOTEwMzExNTQzNDVaMIGQMQswCQYDVQQGEwJVUzELMAkGA1UECAwCSUwxEDAOBgNVBAcMB0NoaWNhZ28xFzAVBgNVBAoMDkFjdGl2ZUNhbXBhaWduMRswGQYDVQQDDBJhY3RpdmVjYW1wYWlnbi5jb20xLDAqBgkqhkiG9w0BCQEWHXBvc3RtYXN0ZXJAYWN0aXZlY2FtcGFpZ24uY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3mBEfbhTQBzO3ntR0aWs9KzjQ6aUUgdQjMgm01+55ji6/ijSnXlfA2jkeS2DLTSna30BktUNnKMyoE4UNdZMo04TiUlBfAJEmGSfM4TqyFsJRgqiMBvt3ck2BHu/Nj28ukMtYEgnCRG3CzhBh41dXWfzgHsnGOE3AH3T58Iu9S+z6yxHbv9Xowf0ved9K3sv0hpBmc4GI3zSI8sDFgCcSKJqfFah9HffFCiwWxJklMWsWHOgt2IxkAat3js8iwiQfXi3pjXSPoimaD+hRQHCqHHiigE0o+SwGnEYoUwGwVI24mGjmI9VyzEhGEEG9tLipj3gQ7dFFxJeAd3U3eJ0CwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQBIwK4iw8Len3LXv1HhDM9KfCh2xBZn+RY56y0m6ao1G3F8doIrr0CrYrUOSAJz0m81jkttaJrIh5YzLwGuZTkscqRQQG8CtOTpaNp3cS+j0qFtoWU6W3hTypcXZ5EukqA34xZWT4utS63n4FHhaq0aEF0WI8nIDQeBO3XV2q+3JHJXJxicpy3xSsU309al9JSLLGgvT4db8FtIzJb0fhUcmZtGRUneKxDPtP0dBkg7keN4DTy89Z0AxMZcPZMKBQvduVhEmWTX7J144FwztVVEP6GbhUo5Q/ThaiOug5xpAQHm8hyfRWVTzme0eDcVrdMZ2/079zAEz210mzjtuQsh-----END CERTIFICATE-----
+Ref:            https://rdap.arin.net/registry/ip/192.92.97.0
+
+
+OrgName:        ActiveCampaign, Inc.
+OrgId:          ACTIV-68
+Address:        1 N Dearborn
+Address:        5th Floor
+City:           Chicago
+StateProv:      IL
+PostalCode:     60602
+Country:        US
+RegDate:        2015-01-20
+Updated:        2024-03-27
+Ref:            https://rdap.arin.net/registry/entity/ACTIV-68
+
+
+OrgNOCHandle: MAILO12-ARIN
+OrgNOCName:   Mailops
+OrgNOCPhone:  +1-800-357-0402 
+OrgNOCEmail:  team-mailops@activecampaign.com
+OrgNOCRef:    https://rdap.arin.net/registry/entity/MAILO12-ARIN
+
+OrgTechHandle: MAILO12-ARIN
+OrgTechName:   Mailops
+OrgTechPhone:  +1-800-357-0402 
+OrgTechEmail:  team-mailops@activecampaign.com
+OrgTechRef:    https://rdap.arin.net/registry/entity/MAILO12-ARIN
+
+OrgRoutingHandle: MAILO12-ARIN
+OrgRoutingName:   Mailops
+OrgRoutingPhone:  +1-800-357-0402 
+OrgRoutingEmail:  team-mailops@activecampaign.com
+OrgRoutingRef:    https://rdap.arin.net/registry/entity/MAILO12-ARIN
+
+OrgDNSHandle: MAILO12-ARIN
+OrgDNSName:   Mailops
+OrgDNSPhone:  +1-800-357-0402 
+OrgDNSEmail:  team-mailops@activecampaign.com
+OrgDNSRef:    https://rdap.arin.net/registry/entity/MAILO12-ARIN
+
+OrgAbuseHandle: ABUSE8976-ARIN
+OrgAbuseName:   Abuse
+OrgAbusePhone:  +1-800-357-0402 
+OrgAbuseEmail:  abuse@activecampaign.com
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE8976-ARIN
+
+
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+┌──(emmanuel㉿kali)-[~]
+└─$                                                                  

@@ -1,0 +1,923 @@
+Delivered-To: afunanya.emmanuel601@gmail.com
+Received: by 2002:a05:6500:25e3:b0:35c:3078:f904 with SMTP id y3csp6721872lqb; Mon, 30 Nov 2026 09:38:32 -0800 (PST)
+X-Received: by 2002:a05:6214:528a:b0:921:122b:80f0 with SMTP id 6a1803df08f44-92134b27629mr654900636d6.46.1796060311835; Mon, 30 Nov 2026 09:38:31 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1796060311; cv=none; d=google.com; s=arc-20260327; b=P3bLKBYok9bIhsxLewvTUAhfoQLNGgt7hDm69djTnkQtvmqfMcgUKpqQA/WcVhaavi EDI73HkJwtLdoD5OvA3xh0We6NOjWyiEgAK+PHt/8hFKb6KNPsrmR+auJPH+GYT97Qic 8B71GLzU03vsK7dS5BaZRe8JwlTHGOf+d0cmDmw+H/DwUdsm29cYd/U8OHTfAhGGbsTs X7dBP2PXk+voSUNyJB4cw3ji2I7QTmzpUwQ6HicSpDqWWEzrk/hcj9dW/K13GOtPIvCF WKo9ruaZN7/+7dcdemtVWG14J4DdfzBs94wsy2S1BkzvcewJgsGvMZHKUJno0Clf/eyb zNMw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327; h=feedback-id:list-unsubscribe:list-unsubscribe-post:mime-version :subject:message-id:to:from:date:cfbl-address:dkim-signature :dkim-signature; bh=R+pX9GdhZqXoGrBbCsMMTkR+K7lqNRBOVA/MY6/caE8=; fh=C9NLO4S/gQY2tLCPw+qoiW6c2GL/cenDh1v7BxjMvNc=; b=XTnqVsFFbagxP18wVjE6VEhm7VI+QzIViwpenQUbrlV2rDVzw7wijildxFn0hN9Er4 W38WiV6Q5srupeLryYwyU0f683rVsjwQ93GFaZ3a2yLqO0gtEzPnG0knCSKKs6gO1HUn WKidew56BtPWoi/AWR0WULEB1HuAokcNzXm7Ks4u0AyBPgURAcX9uN1zy2eAkn1LnBbW OcvGjguwE2BFxqqnP06XNLr5x8K4W+qpDQxrOQ+tl02JVPQHqrsYhhZm5oex7rr/w6m9 2w47wFnR3Kab1Vu6benApUXlsEmscXfB6DTwQIdpIY5BTn8E+RH6u0u7jHjERI4irr/C BYFg==; dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; dkim=pass header.i=@nogigiddy.com header.s=acdkim1 header.b="ccXyuZE/"; dkim=pass header.i=@mailersys.com header.s=acdkim1 header.b="E+/JyXy6"; spf=pass (google.com: domain of bounce-2555295-7546-8704576-afunanya.emmanuel601=gmail.com@em-2555295.nogigiddy.com designates 192.92.97.243 as permitted sender) smtp.mailfrom="bounce-2555295-7546-8704576-afunanya.emmanuel601=gmail.com@em-2555295.nogigiddy.com"; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=nogigiddy.com
+Return-Path: <bounce-2555295-7546-8704576-afunanya.emmanuel601=gmail.com@em-2555295.nogigiddy.com>
+Received: from s3.acemsrvh.com (s3.acemsrvh.com. [192.92.97.243]) by mx.google.com with ESMTPS id 6a1803df08f44-92184ca8011si190516846d6.252.2026.11.30.09.38.31 for <afunanya.emmanuel601@gmail.com> (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256); Mon, 30 Nov 2026 09:38:31 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce-2555295-7546-8704576-afunanya.emmanuel601=gmail.com@em-2555295.nogigiddy.com designates 192.92.97.243 as permitted sender) client-ip=192.92.97.243;
+Authentication-Results: mx.google.com; dkim=pass header.i=@nogigiddy.com header.s=acdkim1 header.b="ccXyuZE/"; dkim=pass header.i=@mailersys.com header.s=acdkim1 header.b="E+/JyXy6"; spf=pass (google.com: domain of bounce-2555295-7546-8704576-afunanya.emmanuel601=gmail.com@em-2555295.nogigiddy.com designates 192.92.97.243 as permitted sender) smtp.mailfrom="bounce-2555295-7546-8704576-afunanya.emmanuel601=gmail.com@em-2555295.nogigiddy.com"; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=nogigiddy.com
+X-KumoRef: eyJfQF8iOiJcXF8vIiwicmVjaXBpZW50IjoiYWZ1bmFueWEuZW1tYW51ZWw2MDFAZ21haWwuY29 tIn0=
+DKIM-Signature: v=1; a=rsa-sha256; d=nogigiddy.com; s=acdkim1; c=relaxed/relaxed; bh=R+pX9GdhZqXoGrBbCsMMTkR+K7lqNRBOVA/MY6/caE8=; h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id: list-unsubscribe:list-unsubscribe-post:cfbl-address; t=1796057176; x=1796661976; b=ccXyuZE/jPYA54YzleUkgcg9kjZB8rgLCdO8W2/o34BidyUi04XClvJPwJUMZa9WZQ5a7Vbai jDXvI+7JxN+WXfJ4m52CnSXKuYinlsp9iasjesSyLzu08d3mASeRcVYYaBvfipxnKNKapdOae0c RBg7zslhwoURc6MJwUpAWtqsv9gMwJE3j0g3/lIyGR/WCgHenGX54bMXtGBJFJ8O5hyvfsASzxX 5LCn64Ks+/vfUQTtWqUErOqfeysYvPyvgDqUC3nxcGK+1BckUt9mOpioWyNjuxTGWk1+yb3vUJd fCcSOHgsWgqoQLQd+rNR0WSrkpZ4+UFa4sjVFA2Hrozw==;
+DKIM-Signature: v=1; a=rsa-sha256; d=mailersys.com; s=acdkim1; c=relaxed/relaxed; bh=R+pX9GdhZqXoGrBbCsMMTkR+K7lqNRBOVA/MY6/caE8=; h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id: list-unsubscribe:list-unsubscribe-post:cfbl-address; t=1796057176; x=1796661976; b=E+/JyXy6C82a/hopGvPf6cWSy7/DjIUgGs5q8ys9GKumBz/9y1AdlMm/5qdlbRfVDs1yyvXTM 4JkM+FNilyhSitJHKkquHxK48Y+ZimY2vQfAvBjKsYzlDrc3lIyUu/U/evRx+C6Jo00OA9iVNGL k6smXM895Q8tdMHEsPn1qCEetCOmMnBWnhO0B43AZ7mX1C9q4KDdzB799txndn2JigsBru4E+ny vGxS2IPqZoeB6htTL5zod/QOnwIXdIYvcn2l/b5vggsP1IEkQysKVt1YKqBtWj4poDeKga9vtxi WVa5NQ6qtLyh4gHaQniUYmHHUrqtrKU+WsSeIoO/rBeA==;
+CFBL-Address: fbl-report@mailersys.com; report=arf
+X-Mailer: ActiveCampaign Mailer
+Received: from service-v2-7c584ccd5b-m2vxq (10.14.131.156) by acems1.com (KumoMTA 10.13.184.234) with ESMTPS (TLSv1_3:TLS13_AES_256_GCM_SHA384)
+  id 8f6f7650ecdd11f1b67102ffc0d1b807 for <afunanya.emmanuel601@gmail.com>; Mon, 30 Nov 2026 16:46:16 +0000
+Date: Mon, 30 Nov 2026 16:46:16 +0000 (GMT)
+From: Skylar henderson <help@nogigiddy.com>
+To: afunanya.emmanuel601@gmail.com
+Message-ID: <833500269.21532325.1796057176293@service-v2-7c584ccd5b-m2vxq>
+Subject: Your Response Has Been Received
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_21532324_679544014.1796057176293"
+X-DKIM-Options: s=acdkim1
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Virtual-Mta: s3.acemsrvh.com
+X-250ok-CID: 2555295-7546
+List-Unsubscribe: <https://tasteoftheoldcountry.activehosted.com/box.php?nl=14&c=7546&m=29191&s=d564102291022f0195f25b6215f79e19&funcml=unsub2&luha=1>,<mailto:unsubscribe-36e286258cc135c7c8e2bfb20dd0aace-7546-d564102291022f0195f25b6215f79e19@s3.acemsrvh.com>
+Feedback-ID: 2555295:activecampaign
+X-Sending-Engine: Hedwig PCS
+X-Report-Abuse: Please report abuse to abuse@activecampaign.com
+X-lid: YWZ1bmFueWEuZW1tYW51ZWw2MDFAZ21haWwuY29tICwgYzc1NDYgLCBtMjkxOTEgLCBzNTAyNzkwOSAsIGwxNA==
+X-mid: YWZ1bmFueWEuZW1tYW51ZWw2MDFAZ21haWwuY29tICwgYzc1NDYgLCBtMjkxOTEgLCBzNTAyNzkwOQ==
+
+------=_Part_21532324_679544014.1796057176293
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+=C2=A0
+
+Hello Emmanuel Afunanya,
+
+This is a confirmation that we have received your interest for education op=
+tions.
+Please complete the following step. It will only take 60 seconds. You may q=
+ualify for $7,395 in grants. Please select the best option now:=20
+
+Click Here & Complete Now https://email.nogigiddy.com/c/7b610fad48e96caa?ut=
+m_source=3D&utm_medium=3Demail-broadcast&utm_campaign=3D&utm_content=3Dzuse=
+rid-8704576&utm_sources=3D%7Butm_sources%7D&list=3DEducation Grant Opportun=
+ities
+
+Skylar
+
+*https://studentaid.gov/understand-aid/types/grants/pell https://studentaid=
+.gov/understand-aid/types/grants/pell
+
+Advertising Disclosures https://email.nogigiddy.com/c/8d844f1377a201e0?
+
+*Up to $7,395 in grant funding may be available to those who qualify. Eligi=
+bility and award amounts vary and are not guaranteed.
+
+**NoGigiddy Privacy Policy**
+
+**Our Approach to Protecting Your Personal Information**
+
+**Last Updated: November 30, 2026**
+
+At NoGigiddy, we understand that privacy matters. We believe individuals sh=
+ould know how their personal information may be collected, used, and shared=
+ when interacting with online services.
+This Privacy Policy outlines our information practices and explains the cho=
+ices available to visitors, subscribers, and individuals who engage with No=
+Gigiddy.
+We are committed to providing clear information about our services while re=
+specting applicable privacy laws and individual preferences.
+
+**1. Information We May Collect**
+When you interact with NoGigiddy, we may collect personal information such =
+as your name, email address, phone number, employment interests, and commun=
+ication preferences.
+We may also collect information about your device, browser, IP address, web=
+site activity, and interactions with our emails.
+Information may be provided directly by you, collected through automated te=
+chnologies, or received from third-party registration and marketing partner=
+s where legally permitted.
+
+**2. How We Use Personal Information**
+We may use collected information to provide requested resources, distribute=
+ newsletters, share job-related information, communicate educational opport=
+unities, and deliver promotional content.
+Information may also be used to respond to inquiries, manage subscriptions,=
+ improve website performance, analyze engagement, prevent misuse, and compl=
+y with legal obligations.
+Our processing activities are subject to applicable privacy and marketing r=
+equirements.
+
+**3. Email Subscriptions and Marketing**
+NoGigiddy may communicate with subscribers through email to provide informa=
+tion about employment resources, services, announcements, and opportunities=
+ offered by independent organizations.
+Marketing communications are sent when an appropriate legal basis exists.
+Recipients may unsubscribe from future marketing messages at any time by se=
+lecting the unsubscribe link included in our emails.
+We process unsubscribe requests in accordance with applicable law.
+
+**4. Information Sharing and Advertising**
+We may share information with service providers, email marketing platforms,=
+ analytics companies, advertising partners, affiliate networks, and other o=
+rganizations that assist with our services.
+Some information may be used for advertising measurement, referral tracking=
+, or promotional activities.
+Depending on applicable law, certain disclosures may qualify as a sale or s=
+haring of personal information or as targeted advertising.
+Where required, individuals must be provided with appropriate notices and p=
+rivacy choices.
+
+**5. Cookies and Tracking Technologies**
+Our website and electronic communications may use cookies, tracking pixels,=
+ and similar technologies to maintain functionality, understand engagement,=
+ and evaluate marketing performance.
+These technologies may collect information about website visits, email inte=
+ractions, and device activity.
+You may be able to manage certain tracking preferences through browser sett=
+ings or available privacy controls.
+Where required, consent will be obtained for applicable tracking activities=
+.
+
+**6. Third-Party Websites**
+NoGigiddy communications may include links to websites operated by independ=
+ent organizations.
+These providers maintain their own privacy policies, terms, and information=
+ practices.
+We encourage individuals to review the applicable policies before submittin=
+g personal information or participating in third-party services.
+
+**7. Data Security and Retention**
+We seek to maintain reasonable safeguards designed to protect personal info=
+rmation against unauthorized access, disclosure, and misuse.
+Information may be retained for periods reasonably necessary to provide ser=
+vices, maintain subscription records, honor opt-out requests, and comply wi=
+th legal obligations.
+No electronic system or method of transmission can guarantee complete secur=
+ity.
+
+**8. Your Privacy Rights**
+Depending on your location and applicable law, you may have rights to acces=
+s, correct, delete, or obtain information about your personal data.
+You may also have rights to opt out of certain data sales, sharing, targete=
+d advertising, or other qualifying processing activities.
+To submit a privacy request, contact **help@nogigiddy.com** mailto:help@nog=
+igiddy.com.
+We will review requests and respond in accordance with applicable legal req=
+uirements.
+
+**9. Children's Privacy**
+NoGigiddy's employment-related and marketing services are not directed towa=
+rd children under 13.
+We do not knowingly seek to collect personal information directly from chil=
+dren under 13 through these services.
+If you believe a child has provided personal information, please contact us=
+.
+
+**10. Changes to This Policy**
+We may revise this Privacy Policy as our services, technology, business pra=
+ctices, or legal requirements change.
+The updated revision date will appear at the beginning of this Policy.
+Where required, additional notice or consent will be provided before implem=
+enting material changes.
+
+**11. Contact Information**
+If you have questions about this Privacy Policy, your personal information,=
+ or your communication preferences, please contact:
+
+**NoGigiddy**
+
+**Website:** NoGigiddy.com
+
+**Email:** help@nogigiddy.com mailto:help@nogigiddy.com
+We appreciate your interest in NoGigiddy and recognize the importance of ma=
+intaining responsible information practices.
+
+**Thank you for taking the time to understand how your information may be h=
+andled.**
+
+**NoGigiddy | Your Privacy. Your Information. Your Choices.**
+_________________
+
+Sent to: afunanya.emmanuel601@gmail.com
+
+Unsubscribe:
+https://tasteoftheoldcountry.activehosted.com/proc.php?c=3D7546&m=3D29191&s=
+=3Dd564102291022f0195f25b6215f79e19&d=3D5027909&v=3D3&nl=3D14&act=3Dunsub
+
+NoGigiddy, 3100 Interstate North Circle Southeast, Suite 200, Atlanta, GA 3=
+0339, United States
+------=_Part_21532324_679544014.1796057176293
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta http-equiv=3D"Content-Language" content=3D"en-us">
+<meta name=3D"format-detection" content=3D"telephone=3Dno">
+<meta name=3D"format-detection" content=3D"date=3Dno">
+<meta name=3D"format-detection" content=3D"address=3Dno">
+<meta name=3D"format-detection" content=3D"email=3Dno">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, minimal-ui, initia=
+l-scale=3D1.0, maximum-scale=3D1.0, user-scalable=3D0;">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<title></title>
+<style data-ac-keep=3D"true"> .ExternalClass { width: 100%; background: inh=
+erit; background-color: inherit; } .ExternalClass, .ExternalClass p, .Exter=
+nalClass span, .ExternalClass font, .ExternalClass td, .ExternalClass div {=
+ line-height: 100%; } .ExternalClass p, .ExternalClass ul, .ExternalClass o=
+l { Margin: 0; } .undoreset div p, .undoreset p { margin-bottom: 20px; } di=
+v[class^=3D"aolmail_divbody"] { overflow: auto; } [owa] #ac-footer { paddin=
+g: 20px 0px !important; background: inherit; background-color: inherit; } a=
+[x-apple-data-detectors] { color: inherit !important; text-decoration: none=
+ !important; font-size: inherit !important; font-family: inherit !important=
+; font-weight: inherit !important; line-height: inherit !important; } @-ms-=
+viewport { width: device-width; } </style>
+<style data-ac-keep=3D"true">
+@media only screen and (max-width: 600px) { /*-----------------------------=
+--------------------------------------------*\ Abandoned Cart widget \*----=
+--------------------------------------------------------------------*/ .td_=
+abandoned-cart img {display: block;padding-right: 0 !important;padding-bott=
+om: 0 !important;width: 100% !important;max-width: 100% !important;height: =
+auto !important;} body { padding: 0!important; font-size:1em!important; } *=
+ { -webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing:=
+ border-box; } *[class].divbody {-webkit-text-size-adjust:none !important;}=
+ *[class].td_picture img {width:auto !important;} *[class].td_text { line-h=
+eight: 110%; } *[class].td_button { width: auto; } /* Collapse all block el=
+ements */ :not(.body) table { display: block!important; float:none!importan=
+t; border-collapse:collapse !important; width:100% !important; min-width:10=
+0% !important; clear:both!important; } :not(.body) thead, :not(.body) tbody=
+, :not(.body) tr { display:block!important; float:none!important; width:100=
+% !important; } :not(.body) th, :not(.body) td, :not(.body) p { display:blo=
+ck!important; float:none!important; width:100% !important; clear:both!impor=
+tant; } /* Remove browser default styling for elements */ ul, ol { margin-l=
+eft: 20px; margin-bottom: 10px; margin-top: 10px; -webkit-margin-before: 0;=
+ -webkit-margin-after: 0; -webkit-padding-start: 0; } /* Set default height=
+ for spacer once collapse */ *[class].spacer { height: auto!important; } a[=
+href^=3Ddate]{ color:inherit !important; text-decoration:none !important;} =
+a[href^=3Dtelephone]{ color:inherit !important; text-decoration:none !impor=
+tant;} a[href^=3Daddress]{ color:inherit !important; text-decoration:none !=
+important;} a[href^=3Demail]{ color:inherit !important; text-decoration:non=
+e !important;} /* Default table cell height */ td[height=3D"10"]{height:10p=
+x!important;font-size:10px!important;line-height:10px!important;}
+td[height=3D"12"]{height:12px!important;font-size:12px!important;line-heigh=
+t:12px!important;} /*------------------------------------------------------=
+-------------------*\ Product Widget \*------------------------------------=
+-------------------------------------*/ .td_product div, .td_product .produ=
+cts-display { float: none !important; display: block !important; width: 100=
+% !important; Margin-bottom: 20px !important; } .td_product img { width: 10=
+0% !important; max-width: 100% !important; } /* Default social icons */ *[c=
+lass].ac-social-icon-16 {width:16px !important; height:16px !important;} *[=
+class].ac-social-icon-24 {width:24px !important; height:24px !important;} *=
+[class].ac-social-icon-28 {width:28px !important; height:28px !important;} =
+*[class].__ac_social_icons { margin-right: 0px !important; } }
+</style>
+<style data-ac-keep=3D"true"> @media only screen and (max-width: 320px) { #=
+layout-row85856 { max-height: 0px!important; font-size: 0px!important; disp=
+lay: none!important; visibility: hidden!important; } div.divbody { padding:=
+ 20px !important; } table, tbody, td, .divbody { display: table !important;=
+ width: 100% !important; max-width: 100% !important; } .td_rss .rss-item im=
+g.iphone_large_image { width: auto !important; } u + .body { display: table=
+ !important; width: 100vw !important; min-width: 100vw !important; } u + .b=
+ody table { display: table !important; width: 100% !important; min-width: 1=
+00% !important; } u + .body td { display: block !important; width: 100% !im=
+portant; min-width: 100% !important; } u + .body img { display: inline-bloc=
+k !important; margin: auto !important; width: auto !important; vertical-ali=
+gn: bottom !important; } u + .body center { display: block !important; marg=
+in: auto !important; width: 100% !important; min-width: 100% !important; te=
+xt-align: center !important; } u + .body table._ac_social_table, u + .body =
+table._ac_social_table td, u + .body table._ac_social_table div, u + .body =
+table._ac_social_table a { display: inline-block !important; margin: auto !=
+important; width: auto !important; min-width: auto !important; text-align: =
+center !important; } u + .body table._ac_social_table img { display: inline=
+-block !important; margin: auto !important; width: 32px !important; min-wid=
+th: 32px !important; max-width: 32px !important; }
+}
+@media only screen and (max-width: 375px) { #layout-row85856 { max-height: =
+0px!important; font-size: 0px!important; display: none!important; visibilit=
+y: hidden!important; } div.divbody { padding: 20px !important; } table, tbo=
+dy, td, .divbody { display: table !important; width: 100% !important; max-w=
+idth: 100% !important; } .td_rss .rss-item img.iphone_large_image { width: =
+auto !important; } u + .body { display: table !important; width: 100vw !imp=
+ortant; min-width: 100vw !important; } u + .body table { display: table !im=
+portant; width: 100% !important; min-width: 100% !important; } u + .body td=
+ { display: block !important; width: 100% !important; min-width: 100% !impo=
+rtant; } u + .body img { display: inline-block !important; margin: auto !im=
+portant; width: auto !important; vertical-align: bottom !important; } u + .=
+body center { display: block !important; margin: auto !important; width: 10=
+0% !important; min-width: 100% !important; text-align: center !important; }=
+ u + .body table._ac_social_table, u + .body table._ac_social_table td, u +=
+ .body table._ac_social_table div, u + .body table._ac_social_table a { dis=
+play: inline-block !important; margin: auto !important; width: auto !import=
+ant; min-width: auto !important; text-align: center !important; } u + .body=
+ table._ac_social_table img { display: inline-block !important; margin: aut=
+o !important; width: 32px !important; min-width: 32px !important; max-width=
+: 32px !important; }
+}
+@media only screen and (max-width: 414px) { #layout-row85856 { max-height: =
+0px!important; font-size: 0px!important; display: none!important; visibilit=
+y: hidden!important; } div.divbody { padding: 20px !important; } table, tbo=
+dy, td, .divbody { display: table !important; width: 100% !important; max-w=
+idth: 100% !important; } .td_rss .rss-item img.iphone_large_image { width: =
+auto !important; } u + .body { display: table !important; width: 100vw !imp=
+ortant; min-width: 100vw !important; } u + .body table { display: table !im=
+portant; width: 100% !important; min-width: 100% !important; } u + .body td=
+ { display: block !important; width: 100% !important; min-width: 100% !impo=
+rtant; } u + .body img { display: inline-block !important; margin: auto !im=
+portant; width: auto !important; vertical-align: bottom !important; } u + .=
+body center { display: block !important; margin: auto !important; width: 10=
+0% !important; min-width: 100% !important; text-align: center !important; }=
+ u + .body table._ac_social_table, u + .body table._ac_social_table td, u +=
+ .body table._ac_social_table div, u + .body table._ac_social_table a { dis=
+play: inline-block !important; margin: auto !important; width: auto !import=
+ant; min-width: auto !important; text-align: center !important; } u + .body=
+ table._ac_social_table img { display: inline-block !important; margin: aut=
+o !important; width: 32px !important; min-width: 32px !important; max-width=
+: 32px !important; }
+}
+@media only screen and (max-width: 667px) { #layout-row85856 { max-height: =
+0px!important; font-size: 0px!important; display: none!important; visibilit=
+y: hidden!important; } div.divbody { padding: 20px !important; } table, tbo=
+dy, td, .divbody { display: table !important; width: 100% !important; max-w=
+idth: 100% !important; } .td_rss .rss-item img.iphone_large_image { width: =
+auto !important; } u + .body { display: table !important; width: 100vw !imp=
+ortant; min-width: 100vw !important; } u + .body table { display: table !im=
+portant; width: 100% !important; min-width: 100% !important; } u + .body td=
+ { display: block !important; width: 100% !important; min-width: 100% !impo=
+rtant; } u + .body img { display: inline-block !important; margin: auto !im=
+portant; width: auto !important; vertical-align: bottom !important; } u + .=
+body center { display: block !important; margin: auto !important; width: 10=
+0% !important; min-width: 100% !important; text-align: center !important; }=
+ u + .body table._ac_social_table, u + .body table._ac_social_table td, u +=
+ .body table._ac_social_table div, u + .body table._ac_social_table a { dis=
+play: inline-block !important; margin: auto !important; width: auto !import=
+ant; min-width: auto !important; text-align: center !important; } u + .body=
+ table._ac_social_table img { display: inline-block !important; margin: aut=
+o !important; width: 32px !important; min-width: 32px !important; max-width=
+: 32px !important; }
+} </style><!--[if !mso]><!-- webfonts --> <!--<![endif]--> <!--[if lt mso 1=
+2]> <![endif]--> <!--[if gte mso 9]>
+<xml> <o:OfficeDocumentSettings> <o:AllowPNG/> <o:PixelsPerInch>96</o:Pixel=
+sPerInch> </o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+</head>
+<body id=3D"ac-designer" class=3D"body" style=3D"font-family: Arial; line-h=
+eight: 1.1; margin: 0px; background-color: #FFFFFF; width: 100%; text-align=
+: center;">
+<div class=3D"divbody" style=3D"margin: 0px; outline: none; padding: 0px; c=
+olor: #000000; font-family: arial; line-height: 1.1; width: 100%; backgroun=
+d-color: #FFFFFF; background: #FFFFFF; text-align: center;">
+<table class=3D"template-table" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" align=3D"left" style=3D"-webkit-text-size-adjust: 100=
+%; border-collapse: collapse; font-size: 14px; min-width: auto; mso-table-l=
+space: 0pt; mso-table-rspace: 0pt; background-color: #FFFFFF; background: #=
+FFFFFF;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td align=3D"center" valign=3D"top" width=3D"100%" style=3D"mso-line-height=
+-rule: exactly;">
+<table class=3D"template-table" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"650" bgcolor=3D"#FFFFFF" style=3D"-webkit-text-size-adjust:=
+ 100%; border-collapse: collapse; font-size: 14px; min-width: auto; mso-tab=
+le-lspace: 0pt; mso-table-rspace: 0pt; max-width: 650px;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout_table_353a9e860e2770fd4156deb1dd570b9e5388d11f" valign=3D"=
+top" align=3D"center" width=3D"650" style=3D"mso-line-height-rule: exactly;=
+">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" class=3D"layout lay=
+out-table root-table" width=3D"650" style=3D"-webkit-text-size-adjust: 100%=
+; border-collapse: collapse; font-size: 14px; min-width: 100%; mso-table-ls=
+pace: 0pt; mso-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin85856" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-webkit-text-size-adjust: 100%; border-collapse: collapse; font-size: =
+14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+<tr id=3D"layout-row85856" class=3D"layout layout-row widget _widget_spacer=
+ " style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-padding85856" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-webkit-text-size-adjust: 100%; border-collapse: collapse; font-size: =
+14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td valign=3D"top" height=3D"30" style=3D"mso-line-height-rule: exactly;">
+<div class=3D"spacer" style=3D"margin: 0; outline: none; padding: 0; height=
+: 30px;">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%" styl=
+e=3D"-webkit-text-size-adjust: 100%; border-collapse: collapse; font-size: =
+14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td class=3D"spacer-body" valign=3D"top" height=3D"30" width=3D"650" style=
+=3D"mso-line-height-rule: exactly;">&nbsp;</td>
+</tr>
+</table>
+</div></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin85855" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly; padding: 0 20px 0 20px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-webkit-text-size-adjust: 100%; border-collapse: initial !important; f=
+ont-size: 14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt;">
+<tr id=3D"layout-row85855" class=3D"layout layout-row widget _widget_text s=
+tyle85855" style=3D"mso-line-height-rule: exactly; margin: 0; padding: 0;">
+<td id=3D"layout-row-padding85855" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly; padding: 0;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-webkit-text-size-adjust: 100%; border-collapse: collapse; font-size: =
+14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"text_div85830" class=3D"td_text td_block" valign=3D"top" align=3D=
+"left" width=3D"610" style=3D"line-height: 115%; mso-line-height-rule: exac=
+tly; margin: 0; outline: none; padding: 0; color: inherit; font-size: 12px;=
+ font-weight: inherit; line-height: 1.15; text-decoration: inherit; font-fa=
+mily: arial;">
+<div style=3D"line-height: 115%; margin: 0; outline: none; padding: 0; colo=
+r: inherit; font-size: inherit; font-weight: inherit; line-height: 1.15; te=
+xt-decoration: inherit; mso-line-height-rule: exactly;" data-line-height=3D=
+"1.15">
+<div style=3D"margin: 0; outline: none; padding: 0; color: #000000; font-si=
+ze: 16px; font-weight: inherit; line-height: inherit; text-decoration: inhe=
+rit; font-family: arial;" class=3D"">
+<br style=3D"font-weight: 400; font-size: 16px; font-family: arial; color: =
+#000000; font-style: normal;"><span style=3D"color: #000000; font-size: 16p=
+x; font-weight: 400; line-height: inherit; text-decoration: inherit; font-f=
+amily: arial; font-style: normal;">Hello Emmanuel Afunanya,</span>
+<br>
+<br><span style=3D"color: #000000; font-size: 16px; font-weight: 400; line-=
+height: inherit; text-decoration: inherit; font-family: arial; font-style: =
+normal;">This is a confirmation that we have received your interest for edu=
+cation options.</span>
+<br><span style=3D"color: #000000; font-size: 16px; font-weight: 400; line-=
+height: inherit; text-decoration: inherit; font-family: arial; font-style: =
+normal;">Please complete the following step. It will only take 60 seconds. =
+You may qualify for $7,395 in grants. Please select the best option now: </=
+span>
+<br>
+<br><a href=3D"https://tasteoftheoldcountry.acemlnd.com/lt.php?x=3D4Ddyo.rE=
+JFmf5pF.yNHKwSQUxKAljdLvjecxZHHDI3LP5p3AzQDHVRJx1n2lvdX3wuY4zKV8JnCb6XV50U2=
+Ih1Ru1HMn-RVfjTZo45fIJXbs5HV60NyYUOS-1X-giN~2" style=3D"margin: 0; outline:=
+ none; padding: 0; color: #045fb4; text-decoration: underline; font-weight:=
+ bold;" class=3D"" target=3D"_blank"><span style=3D"color: #045fb4; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit;"><span style=3D"color: #045fb4; font-size: 16px; font-weight: inher=
+it; line-height: inherit; text-decoration: inherit; font-family: arial; fon=
+t-style: normal;">Click Here</span><span style=3D"color: #045fb4; font-size=
+: 16px; font-weight: inherit; line-height: inherit; text-decoration: inheri=
+t; font-family: arial; font-style: normal;"> &amp; Complete Now</span></spa=
+n></a>
+</div>
+<div style=3D"margin: 0; outline: none; padding: 0; color: #000000; font-si=
+ze: 16px; font-weight: inherit; line-height: inherit; text-decoration: inhe=
+rit; font-family: arial;" class=3D"">
+<br>
+<br>
+Skylar=20
+<br><span style=3D"color: #000000; font-size: 16px; font-weight: 400; line-=
+height: inherit; text-decoration: inherit; font-family: arial; font-style: =
+normal;"> </span>
+<br>
+<br>
+<br>
+<br>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<br>
+</div>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<br>
+</div>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<br>
+</div>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<br>
+</div>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<br>
+</div>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<br>
+</div>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<br>
+</div>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<br>
+</div>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<b style=3D"margin: 0; outline: none; padding: 0; --tw-shadow: 0 0 transpar=
+ent; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color=
+: #fff; --tw-ring-color: rgba(59,130,246,0.5); --tw-ring-offset-shadow: 0 0=
+ transparent; --tw-ring-shadow: 0 0 transparent; font-family: arial; color:=
+ #000000; font-style: normal; font-weight: normal;"><a href=3D"https://tast=
+eoftheoldcountry.acemlnd.com/ltlc/v1/2hoV99vD1UINz7w66CWWtO3th/d56410229102=
+2f0195f25b6215f79e19/31Zk6aI7Zq7KGLWqxgACjRGpEaFcjd9vnhxsjKo~H6PYG2?st=3D17=
+96057175" data-ac-default-color=3D"1" target=3D"_blank" style=3D"margin: 0;=
+ outline: none; padding: 0; color: #045FB4; text-decoration: underline; --t=
+w-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offset-width: 0px; =
+--tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,246,0.5); --tw-r=
+ing-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 transparent; font=
+-family: arial; font-weight: inherit;"><span style=3D"color: inherit; font-=
+size: 10px; font-weight: 400; line-height: inherit; text-decoration: inheri=
+t; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offset-width:=
+ 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,246,0.5); =
+--tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 transparent=
+; font-family: arial; font-style: italic;" class=3D""><b style=3D"margin: 0=
+; outline: none; padding: 0; --tw-shadow: 0 0 transparent; --tw-ring-inset:=
+ ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-col=
+or: rgba(59,130,246,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ri=
+ng-shadow: 0 0 transparent; font-family: arial; font-weight: normal;"><span=
+ style=3D"color: inherit; font-size: inherit; font-weight: 400; line-height=
+: inherit; text-decoration: inherit; --tw-shadow: 0 0 transparent; --tw-rin=
+g-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-=
+ring-color: rgba(59,130,246,0.5); --tw-ring-offset-shadow: 0 0 transparent;=
+ --tw-ring-shadow: 0 0 transparent; font-family: arial; font-style: normal;=
+">*</span></b>https://studentaid.gov/understand-aid/types/grants/pell</span=
+></a></b>
+</div>
+<div style=3D"margin: 0 0px 0 0px; outline: none; padding: 0; color: #00000=
+0; font-size: 10px; font-weight: 400; line-height: inherit; text-decoration=
+: inherit; --tw-shadow: 0 0 transparent; --tw-ring-inset: ; --tw-ring-offse=
+t-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,24=
+6,0.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 tra=
+nsparent; font-family: arial; font-style: normal; text-align: center;">
+<b style=3D"margin: 0; outline: none; padding: 0; --tw-shadow: 0 0 transpar=
+ent; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color=
+: #fff; --tw-ring-color: rgba(59,130,246,0.5); --tw-ring-offset-shadow: 0 0=
+ transparent; --tw-ring-shadow: 0 0 transparent; font-family: arial; font-w=
+eight: normal;"><a href=3D"https://tasteoftheoldcountry.acemlnd.com/ltlc/v1=
+/QJcSD2OytAmyp1jGEsBY-h-PK/d564102291022f0195f25b6215f79e19/31Zk6aI7Zq7KGLW=
+qxgACjRGpEaFcjd9vnhxsjKo~H6PYG2?st=3D1796057175" data-ac-default-color=3D"1=
+" target=3D"_blank" style=3D"margin: 0; outline: none; padding: 0; color: #=
+045FB4; text-decoration: underline; --tw-shadow: 0 0 transparent; --tw-ring=
+-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-r=
+ing-color: rgba(59,130,246,0.5); --tw-ring-offset-shadow: 0 0 transparent; =
+--tw-ring-shadow: 0 0 transparent; font-family: arial; font-weight: 400; fo=
+nt-style: normal;"><span style=3D"color: inherit; font-size: 10px; font-wei=
+ght: inherit; line-height: inherit; text-decoration: inherit; --tw-shadow: =
+0 0 transparent; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-=
+offset-color: #fff; --tw-ring-color: rgba(59,130,246,0.5); --tw-ring-offset=
+-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 transparent; font-family: a=
+rial;">Advertising Disclosures</span></a></b>
+</div>
+</div>
+</div><!--[if (gte mso 12)&(lte mso 15) ]>
+<style data-ac-keep=3D"true" data-ac-inline=3D"false"> #text_div85830, #tex=
+t_div85830 div { line-height: 115% !important; };
+</style>
+<![endif]--></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin85857" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly; padding: 0 20px 0 20px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-webkit-text-size-adjust: 100%; border-collapse: initial !important; f=
+ont-size: 14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt;">
+<tr id=3D"layout-row85857" class=3D"layout layout-row widget _widget_text s=
+tyle85857" style=3D"mso-line-height-rule: exactly; margin: 0; padding: 0;">
+<td id=3D"layout-row-padding85857" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly; padding: 0;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-webkit-text-size-adjust: 100%; border-collapse: collapse; font-size: =
+14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"text_div85832" class=3D"td_text td_block" valign=3D"top" align=3D=
+"left" width=3D"610" style=3D"line-height: 115%; mso-line-height-rule: exac=
+tly; margin: 0; outline: none; padding: 0; color: inherit; font-size: 12px;=
+ font-weight: inherit; line-height: 1.15; text-decoration: inherit; font-fa=
+mily: arial;">
+<div data-line-height=3D"1.15" style=3D"line-height: 115%; margin: 0; outli=
+ne: none; padding: 0; color: inherit; font-size: inherit; font-weight: inhe=
+rit; line-height: 1.15; text-decoration: inherit; mso-line-height-rule: exa=
+ctly;">
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br><span style=3D"color: #000000; font-size: 12px; font-weight: 400; line-=
+height: inherit; text-decoration: inherit; font-family: arial; font-style: =
+normal;">*Up to $7,395 in grant funding may be available to those who quali=
+fy. Eligibility and award amounts vary and are not guaranteed.<br><br><br><=
+br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>=
+<br><br></span>
+<br>
+</div><!--[if (gte mso 12)&(lte mso 15) ]>
+<style data-ac-keep=3D"true" data-ac-inline=3D"false"> #text_div85832, #tex=
+t_div85832 div { line-height: 115% !important; };
+</style>
+<![endif]--></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin85858" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly; padding: 0 20px 0 20px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-webkit-text-size-adjust: 100%; border-collapse: initial !important; f=
+ont-size: 14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt;">
+<tr id=3D"layout-row85858" class=3D"layout layout-row widget _widget_text s=
+tyle85858" style=3D"mso-line-height-rule: exactly; margin: 0; padding: 0;">
+<td id=3D"layout-row-padding85858" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly; padding: 0;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-webkit-text-size-adjust: 100%; border-collapse: collapse; font-size: =
+14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"text_div85833" class=3D"td_text td_block" valign=3D"top" align=3D=
+"left" width=3D"610" style=3D"line-height: 115%; mso-line-height-rule: exac=
+tly; margin: 0; outline: none; padding: 0; color: inherit; font-size: 12px;=
+ font-weight: inherit; line-height: 1.15; text-decoration: inherit; font-fa=
+mily: arial;">
+<div style=3D"line-height: 115%; margin: 0; outline: none; padding: 0; colo=
+r: inherit; font-size: inherit; font-weight: inherit; line-height: 1.15; te=
+xt-decoration: inherit; mso-line-height-rule: exactly;" data-line-height=3D=
+"1.15">
+<b style=3D"margin: 0; outline: none; padding: 0;"></b> <b style=3D"margin:=
+ 0; outline: none; padding: 0;"></b> <b style=3D"margin: 0; outline: none; =
+padding: 0;">NoGigiddy Privacy Policy</b>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">Our Approach to Prot=
+ecting Your Personal Information</b>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">Last Updated: Novemb=
+er 30, 2026</b>
+<br>
+<br>
+At NoGigiddy, we understand that privacy matters. We believe individuals sh=
+ould know how their personal information may be collected, used, and shared=
+ when interacting with online services.=20
+<br>
+This Privacy Policy outlines our information practices and explains the cho=
+ices available to visitors, subscribers, and individuals who engage with No=
+Gigiddy.=20
+<br>
+We are committed to providing clear information about our services while re=
+specting applicable privacy laws and individual preferences.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">1. Information We Ma=
+y Collect</b>
+<br>
+When you interact with NoGigiddy, we may collect personal information such =
+as your name, email address, phone number, employment interests, and commun=
+ication preferences.=20
+<br>
+We may also collect information about your device, browser, IP address, web=
+site activity, and interactions with our emails.=20
+<br>
+Information may be provided directly by you, collected through automated te=
+chnologies, or received from third-party registration and marketing partner=
+s where legally permitted.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">2. How We Use Person=
+al Information</b>
+<br>
+We may use collected information to provide requested resources, distribute=
+ newsletters, share job-related information, communicate educational opport=
+unities, and deliver promotional content.=20
+<br>
+Information may also be used to respond to inquiries, manage subscriptions,=
+ improve website performance, analyze engagement, prevent misuse, and compl=
+y with legal obligations.=20
+<br>
+Our processing activities are subject to applicable privacy and marketing r=
+equirements.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">3. Email Subscriptio=
+ns and Marketing</b>
+<br>
+NoGigiddy may communicate with subscribers through email to provide informa=
+tion about employment resources, services, announcements, and opportunities=
+ offered by independent organizations.=20
+<br>
+Marketing communications are sent when an appropriate legal basis exists.=
+=20
+<br>
+Recipients may unsubscribe from future marketing messages at any time by se=
+lecting the unsubscribe link included in our emails.=20
+<br>
+We process unsubscribe requests in accordance with applicable law.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">4. Information Shari=
+ng and Advertising</b>
+<br>
+We may share information with service providers, email marketing platforms,=
+ analytics companies, advertising partners, affiliate networks, and other o=
+rganizations that assist with our services.=20
+<br>
+Some information may be used for advertising measurement, referral tracking=
+, or promotional activities.=20
+<br>
+Depending on applicable law, certain disclosures may qualify as a sale or s=
+haring of personal information or as targeted advertising.=20
+<br>
+Where required, individuals must be provided with appropriate notices and p=
+rivacy choices.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">5. Cookies and Track=
+ing Technologies</b>
+<br>
+Our website and electronic communications may use cookies, tracking pixels,=
+ and similar technologies to maintain functionality, understand engagement,=
+ and evaluate marketing performance.=20
+<br>
+These technologies may collect information about website visits, email inte=
+ractions, and device activity.=20
+<br>
+You may be able to manage certain tracking preferences through browser sett=
+ings or available privacy controls.=20
+<br>
+Where required, consent will be obtained for applicable tracking activities=
+.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">6. Third-Party Websi=
+tes</b>
+<br>
+NoGigiddy communications may include links to websites operated by independ=
+ent organizations.=20
+<br>
+These providers maintain their own privacy policies, terms, and information=
+ practices.=20
+<br>
+We encourage individuals to review the applicable policies before submittin=
+g personal information or participating in third-party services.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">7. Data Security and=
+ Retention</b>
+<br>
+We seek to maintain reasonable safeguards designed to protect personal info=
+rmation against unauthorized access, disclosure, and misuse.=20
+<br>
+Information may be retained for periods reasonably necessary to provide ser=
+vices, maintain subscription records, honor opt-out requests, and comply wi=
+th legal obligations.=20
+<br>
+No electronic system or method of transmission can guarantee complete secur=
+ity.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">8. Your Privacy Righ=
+ts</b>
+<br>
+Depending on your location and applicable law, you may have rights to acces=
+s, correct, delete, or obtain information about your personal data.=20
+<br>
+You may also have rights to opt out of certain data sales, sharing, targete=
+d advertising, or other qualifying processing activities.=20
+<br>
+To submit a privacy request, contact <a href=3D"mailto:help@nogigiddy.com" =
+data-ac-default-color=3D"1" target=3D"_blank" style=3D"margin: 0; outline: =
+none; padding: 0; color: #045FB4; text-decoration: underline;"><b style=3D"=
+margin: 0; outline: none; padding: 0; color: ;">help@nogigiddy.com</b></a>.=
+=20
+<br>
+We will review requests and respond in accordance with applicable legal req=
+uirements.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">9. Children's Privac=
+y</b>
+<br>
+NoGigiddy's employment-related and marketing services are not directed towa=
+rd children under 13.=20
+<br>
+We do not knowingly seek to collect personal information directly from chil=
+dren under 13 through these services.=20
+<br>
+If you believe a child has provided personal information, please contact us=
+.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">10. Changes to This =
+Policy</b>
+<br>
+We may revise this Privacy Policy as our services, technology, business pra=
+ctices, or legal requirements change.=20
+<br>
+The updated revision date will appear at the beginning of this Policy.=20
+<br>
+Where required, additional notice or consent will be provided before implem=
+enting material changes.=20
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">11. Contact Informat=
+ion</b>
+<br>
+If you have questions about this Privacy Policy, your personal information,=
+ or your communication preferences, please contact:=20
+<br><b style=3D"margin: 0; outline: none; padding: 0;">NoGigiddy</b>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">Website:</b> NoGigid=
+dy.com=20
+<br><b style=3D"margin: 0; outline: none; padding: 0;">Email:</b> <a href=
+=3D"mailto:help@nogigiddy.com" data-ac-default-color=3D"1" target=3D"_blank=
+" style=3D"margin: 0; outline: none; padding: 0; color: #045FB4; text-decor=
+ation: underline;"><span style=3D"color: ; font-size: inherit; font-weight:=
+ inherit; line-height: inherit; text-decoration: inherit;">help@nogigiddy.c=
+om</span></a>
+<br>
+We appreciate your interest in NoGigiddy and recognize the importance of ma=
+intaining responsible information practices.=20
+<br><b style=3D"margin: 0; outline: none; padding: 0;">Thank you for taking=
+ the time to understand how your information may be handled.</b>
+<br>
+<br><b style=3D"margin: 0; outline: none; padding: 0;">NoGigiddy | Your Pri=
+vacy. Your Information. Your Choices.</b> <b style=3D"margin: 0; outline: n=
+one; padding: 0;"></b> <b style=3D"margin: 0; outline: none; padding: 0;"><=
+/b>
+<br>
+</div><!--[if (gte mso 12)&(lte mso 15) ]>
+<style data-ac-keep=3D"true" data-ac-inline=3D"false"> #text_div85833, #tex=
+t_div85833 div { line-height: 115% !important; };
+</style>
+<![endif]--></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table>
+</div>
+<br>
+<div id=3D"ac-footer" style=3D"clear:both;background-color:inherit;backgrou=
+nd:inherit;min-width:100%;mso-table-lspace:0pt;mso-table-rspace:0pt;padding=
+:20px;color:#000000;font-size:11px;font-family:arial,helvetica,sans-serif;l=
+ine-height:140%;line-height:1.4;text-align:center;box-sizing:border-box;">
+<center>
+Sent to:<span style=3D"font-size:11px;font-family:arial,helvetica,sans-seri=
+f;font-weight:normal;text-decoration:none;outline:none;">afunanya.emmanuel6=
+01@gmail.com</span>
+<br>
+<br><a href=3D"https://tasteoftheoldcountry.activehosted.com/proc.php?c=3D7=
+546&m=3D29191&s=3Dd564102291022f0195f25b6215f79e19&d=3D5027909&v=3D3&nl=3D1=
+4&act=3Dunsub" style=3D"font-size:11px;font-family:arial,helvetica,sans-ser=
+if;font-weight:bold;text-decoration:underline;"><span style=3D"font-weight:=
+bold;text-decoration:underline;">Unsubscribe</span></a>
+<br>
+<br>
+NoGigiddy, 3100 Interstate North Circle Southeast, Suite 200, Atlanta, GA 3=
+0339, United States
+</center>
+</div>
+<br>
+<img src=3D"https://tasteoftheoldcountry.acemlnd.com/lteo?x=3D6ldyo.rEJFmf5=
+pF.yNHKwRPf23EkjkAxLtVjYHbHInCb5HV6y_1HheBs3XFWidQgk-cwYKbKKqWa7.4tNt~FUed0=
+1HWSywZijMU2YuI6r6HPI8qq~hQ4ThWoCa3ezQQqk-Uwb8gAUqnV4K.4~UyLwOPcCOBfyAQs_xI=
+kXXnEKnIMD8WtNt1KVOVt3XGSxgtgjuminqo5lFig5pB-ztD" alt=3D"" border=3D"0" wid=
+th=3D"1" height=3D"1" style=3D"display:block;width:1px!important;min-width:=
+1px!important;max-width:1px!important;height:1px!important;border:0;overflo=
+w:hidden;"/>
+</body>
+</html>
+------=_Part_21532324_679544014.1796057176293--
