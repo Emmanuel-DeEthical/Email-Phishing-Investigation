@@ -8,7 +8,7 @@ Return-Path: <bounce-2555295-7546-8704576-xxxxxxxxxxxxxxxx=gmail.com@em-2555295.
 Received: from s3.acemsrvh.com (s3.acemsrvh.com. [192.92.97.243]) by mx.google.com with ESMTPS id 6a1803df08f44-92184ca8011si190516846d6.252.2026.11.30.09.38.31 for <xxxxxxxxxxxxxxx@gmail.com> (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256); Mon, 30 Nov 2026 09:38:31 -0800 (PST)
 Received-SPF: pass (google.com: domain of bounce-2555295-7546-8704576-XXX=gmail.com@em-2555295.nogigiddy.com designates 192.92.97.243 as permitted sender) client-ip=192.92.97.243;
 Authentication-Results: mx.google.com; dkim=pass header.i=@nogigiddy.com header.s=acdkim1 header.b="ccXyuZE/"; dkim=pass header.i=@mailersys.com header.s=acdkim1 header.b="E+/JyXy6"; spf=pass (google.com: domain of bounce-2555295-7546-8704576-XXX=gmail.com@em-2555295.nogigiddy.com designates 192.92.97.243 as permitted sender) smtp.mailfrom="bounce-2555295-7546-8704576-XXX=gmail.com@em-2555295.nogigiddy.com"; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=nogigiddy.com
-X-KumoRef: eyJfxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxeWEuZW1tYW51ZWw2MDFAZ21haWwuY29 tIn0=
+X-KumoRef: eyJfxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 DKIM-Signature: v=1; a=rsa-sha256; d=nogigiddy.com; s=acdkim1; c=relaxed/relaxed; bh=R+pX9GdhZqXoGrBbCsMMTkR+K7lqNRBOVA/MY6/caE8=; h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id: list-unsubscribe:list-unsubscribe-post:cfbl-address; t=1796057176; x=1796661976; b=ccXyuZE/jPYA54YzleUkgcg9kjZB8rgLCdO8W2/o34BidyUi04XClvJPwJUMZa9WZQ5a7Vbai jDXvI+7JxN+WXfJ4m52CnSXKuYinlsp9iasjesSyLzu08d3mASeRcVYYaBvfipxnKNKapdOae0c RBg7zslhwoURc6MJwUpAWtqsv9gMwJE3j0g3/lIyGR/WCgHenGX54bMXtGBJFJ8O5hyvfsASzxX 5LCn64Ks+/vfUQTtWqUErOqfeysYvPyvgDqUC3nxcGK+1BckUt9mOpioWyNjuxTGWk1+yb3vUJd fCcSOHgsWgqoQLQd+rNR0WSrkpZ4+UFa4sjVFA2Hrozw==;
 DKIM-Signature: v=1; a=rsa-sha256; d=mailersys.com; s=acdkim1; c=relaxed/relaxed; bh=R+pX9GdhZqXoGrBbCsMMTkR+K7lqNRBOVA/MY6/caE8=; h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id: list-unsubscribe:list-unsubscribe-post:cfbl-address; t=1796057176; x=1796661976; b=E+/JyXy6C82a/hopGvPf6cWSy7/DjIUgGs5q8ys9GKumBz/9y1AdlMm/5qdlbRfVDs1yyvXTM 4JkM+FNilyhSitJHKkquHxK48Y+ZimY2vQfAvBjKsYzlDrc3lIyUu/U/evRx+C6Jo00OA9iVNGL k6smXM895Q8tdMHEsPn1qCEetCOmMnBWnhO0B43AZ7mX1C9q4KDdzB799txndn2JigsBru4E+ny vGxS2IPqZoeB6htTL5zod/QOnwIXdIYvcn2l/b5vggsP1IEkQysKVt1YKqBtWj4poDeKga9vtxi WVa5NQ6qtLyh4gHaQniUYmHHUrqtrKU+WsSeIoO/rBeA==;
 CFBL-Address: fbl-report@mailersys.com; report=arf
@@ -30,8 +30,8 @@ List-Unsubscribe: <https://tasteoftheoldcountry.activehosted.com/box.php?nl=14&c
 Feedback-ID: 2555295:activecampaign
 X-Sending-Engine: Hedwig PCS
 X-Report-Abuse: Please report abuse to abuse@activecampaign.com
-X-lid: YWZ1bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxuY29tICwgYzc1NDYgLCBtMjkxOTEgLCBzNTAyNzkwOSAsIGwxNA==
-X-mid: YWZ1bmFxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxICwgYzc1NDYgLCBtMjkxOTEgLCBzNTAyNzkwOQ==
+X-lid: YWZ1bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx==
+X-mid: YWZ1bmFxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx==
 
 ------=_Part_21532324_679544014.1796057176293
 Content-Type: text/plain; charset=UTF-8
@@ -438,7 +438,7 @@ rit; font-family: arial;" class=3D"">
 <br style=3D"font-weight: 400; font-size: 16px; font-family: arial; color: =
 #000000; font-style: normal;"><span style=3D"color: #000000; font-size: 16p=
 x; font-weight: 400; line-height: inherit; text-decoration: inherit; font-f=
-amily: arial; font-style: normal;">Hello Emmanuel Afunanya,</span>
+amily: arial; font-style: normal;">Hello Em...................,</span>
 <br>
 <br><span style=3D"color: #000000; font-size: 16px; font-weight: 400; line-=
 height: inherit; text-decoration: inherit; font-family: arial; font-style: =
