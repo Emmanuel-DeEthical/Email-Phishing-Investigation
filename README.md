@@ -57,7 +57,7 @@ T1656 Impersonation
 
 ## 8. Recommendations
 
-Do not interact with the link. Block nogigiddy.com and the acemlnd.com tracker family at the mail gateway. Report the campaign through both abuse routes: ActiveCampaign, naming the account slug tasteoftheoldcountry and the full tracker URL, and the domain registrar GoDaddy at abuse@godaddy.com, naming the domain and its privacy proxy. Add a detection for authenticated mail from a privacy-proxied or newly seen domain sent through a bulk platform whose body carries urgency plus a monetary figure. Retain the Gmail "Show original" export as the evidentiary record.
+Do not interact with the link. Block nogigiddy.com and the acemlnd.com tracker family at the mail gateway. Report the campaign through both abuse routes: ActiveCampaign, naming the account slug tasteoftheoldcountry and the full tracker URL, and the domain registrar GoDaddy at abuse@godaddy[.]com, naming the domain and its privacy proxy. Add a detection for authenticated mail from a privacy-proxied or newly seen domain sent through a bulk platform whose body carries urgency plus a monetary figure. Retain the Gmail "Show original" export as the evidentiary record.
 
 ## 9. Detection logic (proposed)
 
