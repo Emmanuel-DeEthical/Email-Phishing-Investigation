@@ -80,7 +80,7 @@ The landing page was not resolved, so the specific harvesting mechanism (credent
 ![E1 Headers](evidence/E1-headers.png)
 ![E3 Body](evidence/E3-body.png)
 
-Evidence handling: sample received 30 November 2026 and exported 27 December 2026 from the analyst's own mailbox. Raw copy saved as original.eml, SHA-256 bc5280028bafbb7cd7adf48b8fdab1b439697582bfd3716fc8cb407b7fec674f, computed 27 December 2026. Header export and screenshots retained unmodified. The link target is stored defanged and was never opened, so no redirect was followed.
+Evidence handling: sample received 30 November 2026 and exported 27 December 2026 from the analyst's own mailbox. The raw .eml is retained privately and not published; its SHA-256 is bc5280028bafbb7cd7adf48b8fdab1b439697582bfd3716fc8cb407b7fec674f, computed 27 December 2026. Published exhibits E1 to E5 have the analyst's own email address redacted. The link target is stored defanged and was never opened, so no redirect was followed.
 
 ## 12. References
 
