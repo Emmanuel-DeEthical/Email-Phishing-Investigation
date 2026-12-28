@@ -1,7 +1,9 @@
 # Phishing Email Investigation Report: Fake Grant Award
 
 Analyst: Emmanuel Afunanya
+
 Date: 27 December 2026
+
 Verdict: authenticated bulk spam with a social-engineering payload. Not a spoof. Confidence: high for the classification, not resolved for the final landing page.
 
 ## 1. Summary
@@ -11,9 +13,13 @@ An email arrived in a personal Gmail inbox claiming the recipient had been award
 ## 2. Sample details
 
 From: "Skylar henderson" <help@nogigiddy[.]com>, sent using ActiveCampaign Mailer
+
 To: [redacted]
+
 Subject: Your Response Has Been Received
+
 Received: 30 November 2026, 18:38 Africa/Lagos
+
 Body: false premise of a submitted response, a fixed award figure of $7,395, a 60-second deadline, a generic call-to-action reading "Click Here & Complete Now", signed "Skylar". Gmail displayed a spam-similarity warning banner.
 
 ## 3. Header and infrastructure analysis
@@ -21,7 +27,9 @@ Body: false premise of a submitted response, a fixed award figure of $7,395, a 6
 Message-ID: <833500269[.]21532325[.]1796057176293@service-v2-7c584ccd5b-m2vxq>. The host part is an ActiveCampaign sending service, and the 10-digit number resolves as a Unix timestamp to 16:46 UTC on 30 November 2026, matching the platform's Created field. Created 17:46 local, delivered after 3135 seconds (52 minutes), Gmail receipt stamped 09:38:31 -0800, which is 17:38 UTC. All three clocks agree once timezone is normalised, indicating a queue-based bulk sender rather than an interactive mail client.
 
 SPF: PASS, IP 192.92.97.243 (authorised by nogigiddy.com)
+
 DKIM: PASS, d=nogigiddy.com
+
 DMARC: PASS, aligned
 
 Interpretation: all three checks confirm the message genuinely originated from nogigiddy.com through its own bulk-mailer account. Authentication validates the sender identity and says nothing about legitimacy. The domain is unrelated to any government, education or grant body, so the deception is in the domain itself, not in forgery.
@@ -29,6 +37,7 @@ Interpretation: all three checks confirm the message genuinely originated from n
 ## 4. Link analysis
 
 Anchor text: "Click Here & Complete Now"
+
 Target: hxxps://tasteoftheoldcountry[.]acemlnd[.]com/lt[.]php?x=4Ddyo[.]rEJFmf5pF[.]yNHKwSQUxKAljdLvjecxZHHDI3LP5p3AzQDHVRJx1n2lvdX3wuY4zKV8JnCb6XV50U2Ih1Ru1HMn-RVfjTZo45fIJXbs5HV60NyYUOS-1X-giN~2
 
 acemlnd[.]com is a link-tracking domain controlled by ActiveCampaign, and the /lt.php?x= handler is its click tracker. The subdomain tasteoftheoldcountry is the account slug, the identifier for the marketing account the mail came from, which is unrelated to the claimed sender. The final landing page sits behind the redirect and was not resolved. The address was obtained by copying the link, never by clicking it.
@@ -52,7 +61,9 @@ Defanged for safe sharing.
 ## 7. MITRE ATT&CK mapping
 
 T1566.002 Phishing: Spearphishing Link
+
 T1585.002 Establish Accounts: Email Accounts
+
 T1656 Impersonation
 
 ## 8. Recommendations
